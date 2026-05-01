@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://084m281fp4gq"]
+
+[ext_resource type="Texture2D" uid="uid://bcdyyxhs3v52n" path="res://kenney_new-platformer-pack-1.1 (1)/Sprites/Enemies/Default/slime_spike_flat.png" id="1_sl1jc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qcbvg"]
+size = Vector2(25, 20)
+
+[node name="Obstacle" type="Area2D" unique_id=1317432637 groups=["enemies"]]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1117916525]
+position = Vector2(-1.5258789e-05, -9)
+scale = Vector2(1, 1.042)
+texture = ExtResource("1_sl1jc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1428105198]
+position = Vector2(0, 4)
+scale = Vector2(2, 2)
+shape = SubResource("RectangleShape2D_qcbvg")

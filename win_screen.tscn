@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bt2ffahtotftp"]
+
+[ext_resource type="Script" uid="uid://1din3fi4ngrx" path="res://win_screen.gd" id="1_l2arl"]
+[ext_resource type="Texture2D" uid="uid://b4odlamf184u5" path="res://kenney_new-platformer-pack-1.1 (1)/Sprites/Characters/Default/youwin.jpg" id="2_wmwda"]
+
+[sub_resource type="FontVariation" id="FontVariation_l5t5q"]
+
+[node name="WinScreen" type="Node2D" unique_id=1053088214]
+script = ExtResource("1_l2arl")
+
+[node name="WinImage" type="Sprite2D" parent="." unique_id=424993189]
+position = Vector2(579, 325)
+scale = Vector2(0.6, 0.39630768)
+texture = ExtResource("2_wmwda")
+
+[node name="BackText" type="Label" parent="." unique_id=731815002]
+offset_left = 290.0
+offset_right = 930.0
+offset_bottom = 110.0
+theme_override_fonts/font = SubResource("FontVariation_l5t5q")
+theme_override_font_sizes/font_size = 60
+text = "Press Enter to go back"

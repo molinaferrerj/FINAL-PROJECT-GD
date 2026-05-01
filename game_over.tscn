@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bltrmro3vpg30"]
+
+[ext_resource type="Script" uid="uid://cmchdvjbek4yk" path="res://game_over.gd" id="1_y26ei"]
+[ext_resource type="Texture2D" uid="uid://cm6u5wbe13k43" path="res://game over.webp" id="2_yxx3c"]
+
+[node name="GameOver" type="Node2D" unique_id=1452215385]
+script = ExtResource("1_y26ei")
+
+[node name="GameOverImage" type="Sprite2D" parent="." unique_id=1915543142]
+position = Vector2(579, 325.00003)
+scale = Vector2(0.29811198, 0.29699072)
+texture = ExtResource("2_yxx3c")
+
+[node name="RestartGame" type="Label" parent="." unique_id=1364663379]
+offset_left = 339.0
+offset_top = 511.0
+offset_right = 889.0
+offset_bottom = 621.0
+theme_override_colors/font_color = Color(0.4, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0.4, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0.4, 0, 0, 1)
+theme_override_font_sizes/font_size = 80
+text = "Restart Game!"

@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://disx0ku6uxok6"]
+
+[ext_resource type="Texture2D" uid="uid://xonm6ngsjy0b" path="res://kenney_new-platformer-pack-1.1 (1)/Sprites/Characters/Default/character_purple_front.png" id="1_4flbx"]
+[ext_resource type="Script" uid="uid://djav1vu6quty5" path="res://player.gd" id="1_script"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sh265"]
+size = Vector2(40, 184.5)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_onrkg"]
+radius = 33.0
+height = 114.0
+
+[node name="Player" type="CharacterBody2D" unique_id=346702993]
+script = ExtResource("1_script")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2065943747]
+position = Vector2(-9, -28.25)
+shape = SubResource("RectangleShape2D_sh265")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=399701115]
+scale = Vector2(0.5, 0.5)
+
+[node name="CharacterPurpleFront" type="Sprite2D" parent="." unique_id=610481780]
+scale = Vector2(1, 0.968)
+texture = ExtResource("1_4flbx")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1951627595]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=629565420]
+shape = SubResource("CapsuleShape2D_onrkg")
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]

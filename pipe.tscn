@@ -1,0 +1,33 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://pipe.gd" id="1_pipe"]
+[ext_resource type="Texture2D" uid="uid://dechwj0agxttf" path="res://kenney_new-platformer-pack-1.1 (1)/Sprites/Tiles/Default/block_green.png" id="2_green"]
+
+[sub_resource type="RectangleShape2D" id="PipeShape"]
+size = Vector2(80, 700)
+
+[node name="PipePair" type="Node2D"]
+script = ExtResource("1_pipe")
+
+[node name="TopPipe" type="Area2D" parent="."]
+position = Vector2(0, -450)
+
+[node name="Sprite2D" type="Sprite2D" parent="TopPipe"]
+scale = Vector2(0.625, 5.47)
+texture = ExtResource("2_green")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TopPipe"]
+shape = SubResource("PipeShape")
+
+[node name="BottomPipe" type="Area2D" parent="."]
+position = Vector2(0, 450)
+
+[node name="Sprite2D" type="Sprite2D" parent="BottomPipe"]
+scale = Vector2(0.625, 5.47)
+texture = ExtResource("2_green")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BottomPipe"]
+shape = SubResource("PipeShape")
+
+[connection signal="body_entered" from="TopPipe" to="." method="_on_top_body_entered"]
+[connection signal="body_entered" from="BottomPipe" to="." method="_on_bottom_body_entered"]
